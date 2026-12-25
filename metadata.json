@@ -1,0 +1,6 @@
+{
+  "name": "MAHANDRY SOCIAL",
+  "description": "Connect • Share • Chat — Complete public social network combining news feed, private Messenger chat, friendships, 24-hour stories, and vertical short videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
